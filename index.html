@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>뉴스레터</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            font-family: Arial, sans-serif;
+        }
+
+        .newsletter {
+            width: 900px;
+            margin: 30px auto;
+            background-color: white;
+            border: 1px solid #ddd;
+        }
+
+        .header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        .main-news {
+            padding: 30px;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        .main-news img {
+            width: 100%;
+            max-width: 800px;
+            height: 300px;
+            object-fit: cover;
+            border: 1px solid #ddd;
+        }
+
+        button {
+            padding: 12px 24px;
+            background-color: #222;
+            color: white;
+            border: none;
+        }
+
+        .card-section {
+            padding: 30px;
+        }
+
+        .card-section h2 {
+            text-align: center;
+        }
+
+        .card-wrap {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .card {
+            width: 260px;
+            border: 1px solid #ddd;
+            background-color: #fafafa;
+            padding: 15px;
+            transition: 0.3s;
+        }
+
+        .card img {
+            height: 160px;
+            object-fit: cover;
+            border: 1px solid #ddd;
+        }
+
+        .card button {
+            margin-top: 10px;
+            background-color: #444;
+            color: white;
+            border: none;
+            padding: 10px 16px;
+        }
+
+        .footer {
+            text-align: center;
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            font-size: 14px;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="newsletter">
+        <div class="header">
+            <h1>WEEKLY NEWSLETTER</h1>
+            <p>이번 주 주요 소식을 확인하세요</p>
+        </div>
+
+        <div class="main-news">
+            <img src="https://picsum.photos/800/300?random=1" alt="대표기사이미지">
+            <h2>생성형 AI, 교육을 바꾸다</h2>
+            <button>자세히 보기</button>
+        </div>
+
+        <div class="card-section">
+            <h2>추천 기사</h2>
+
+            <div class="card-wrap">
+                <div class="card">
+                    <img src="https://picsum.photos/300/160?random=2" alt="AI와 웹 개발">
+                    <h3>AI와 웹 개발</h3>
+                    <p>HTML과 CSS를 활용하여 다양한 웹 화면을 만들 수 있습니다.</p>
+                    <button>읽어보기</button>
+                </div>
+
+                <div class="card">
+                    <img src="https://picsum.photos/300/160?random=3" alt="디자인 트렌드">
+                    <h3>디자인 트렌드</h3>
+                    <p>카드형 UI와 심플한 레이아웃은 최신 웹 디자인에서 자주 사용됩니다.</p>
+                    <button>읽어보기</button>
+                </div>
+
+                <div class="card">
+                    <img src="https://picsum.photos/300/160?random=4" alt="학생 포트폴리오">
+                    <h3>학생 포트폴리오</h3>
+                    <p>완성한 화면을 모아두면 취업용 포트폴리오 자료로 활용할 수 있습니다.</p>
+                    <button>읽어보기</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            Copyright 2026. Web Programming Class
+        </div>
+    </div>
+
+</body>
+</html>
